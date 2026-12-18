@@ -19,6 +19,7 @@
 - Random Forest, KNN, Linear Regression
 
 ## Dashboard (Tableau)
+<img width="603" height="341" alt="Screenshot 2026-12-19 010822" src="https://github.com/user-attachments/assets/7a9a97c2-e9e5-4d92-b409-94806df1c528" />
 
 <img width="592" height="337" alt="Screenshot 2026-12-18 155722" src="https://github.com/user-attachments/assets/6ee2d891-6175-4ec5-9acc-6898c2712cfd" />
 
