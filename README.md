@@ -1,4 +1,4 @@
-# Hệ thống Kho dữ liệu & Trực quan hóa Thành tích NCKH Giảng viên Đại học Đà Nẵng
+# Data Warehouse & Data Visualization Về Thông Tin Khoa Học Giảng viên Đại học Đà Nẵng
 
 <img width="3946" height="1866" alt="architecture" src="https://github.com/user-attachments/assets/2ab26d7f-ae75-4368-b99f-06b391142f62" />
 
