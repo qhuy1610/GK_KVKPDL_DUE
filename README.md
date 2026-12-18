@@ -14,7 +14,7 @@
 4. **Gold**: SSIS chuyển dữ liệu sang mô hình Star Schema
 5. **Điều phối**: Apache Airflow giám sát và chạy tự động, triển khai bằng Docker
 
-## Khai phá dữ liệu
+## Khai phá dữ liệu với Orange Data Mining
 - K-Means
 - Random Forest, KNN, Linear Regression
 
@@ -23,7 +23,7 @@
 <img width="592" height="337" alt="Screenshot 2026-12-18 155722" src="https://github.com/user-attachments/assets/6ee2d891-6175-4ec5-9acc-6898c2712cfd" />
 
 
-[Xem dashboard trên Tableau Public](https://public.tableau.com/app/profile/huy.pham3264/viz/Kinn_DW_17772871676080/Thnhtch)
+[Xem dashboard trên Tableau Public(mở bằng google để không lỗi)](https://public.tableau.com/app/profile/huy.pham3264/viz/Kinn_DW_17772871676080/Thnhtch)
 
 ## Demo video
-[Xem video demo dashboard](DÁN_LINK_VIDEO_TẠI_ĐÂY)
+[Xem video demo dashboard](https://youtu.be/2bWS9CPabTY))
